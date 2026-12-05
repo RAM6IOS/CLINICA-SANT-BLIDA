@@ -1,0 +1,6 @@
+{
+  "name": "Clinica Santé Blida",
+  "description": "Centre privé de diagnostic médical, imagerie, analyses biologiques et consultations pluridisciplinaires à Bab Dzair, Blida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

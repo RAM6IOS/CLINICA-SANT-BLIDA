@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administration (Concept) — Clinica Santé Blida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1af87280664b0aeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-green': '#166534',
+        'brand-emerald': '#2E7D32',
+        'emergency-red': '#BA1A1A',
+        'success': '#1F6C3A',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#004C22',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#166534',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#49654D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E4F0E5',
+        'light-on-secondary-container': '#1B3621',
+        'light-tertiary': '#722736',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFECED',
+        'light-on-tertiary-container': '#5C1626',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#181D18',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E0E4DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F9F7',
+        'light-surface-container': '#EEF2EE',
+        'light-surface-container-high': '#E6E9E2',
+        'light-surface-container-highest': '#DCE1DA',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#E4ECE4',
+        'light-on-surface-variant': '#404940',
+        'light-outline': '#707A6F',
+        'light-outline-variant': '#D4DDD5',
+        'light-inverse-surface': '#2D322D',
+        'light-inverse-on-surface': '#EEF2EB',
+        'light-inverse-primary': '#8BD79B',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Yrsa:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Demo Banner -->
+    <div class="bg-light-secondary-container text-light-on-secondary-container border-b border-light-outline-variant px-4 md:px-6 py-2.5">
+      <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">info</span>
+          <span class="font-label text-label-md">
+            Concept d&#39;interface administrative — Données fictives de démonstration uniquement (aucune donnée patient réelle exposée).
+          </span>
+        </div>
+        <a href="../accueil/Accueil.html" class="font-label text-label-md text-light-primary underline">Retour au site public</a>
+      </div>
+    </div>
+
+    <!-- Admin Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVLL1H5-ytbqBpPjKHu_Pl4t4ZWddHLch_B3po6FkE9I1Ut86dzMQErrpApdGy15-cL7iI3uBa39y8_mI2h6gwN-fSn5P4fwpg0Xa7ELD-dDu8XXeaz1UYRplp2wycp4vxhS-kqBs6Bo7CEGzSrrsR-Irz8ENDYcckfL7hQFzKIRvI114mfuPCaXcGXuMLbmizXkwZgIM4oRhJOKRa_B9Evj_F6b3R04gLdtm0Bf5Q54dHsNCA5CU7522T" alt="Clinica Santé Blida" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="5af66c6eb357cd6e===../../uploads/download-1-797894.jpg">
+          <div class="min-w-0 truncate">
+            <span class="font-title text-title-md text-light-primary">CLINICA SANTÉ BLIDA</span>
+            <span class="font-label text-label-md text-light-on-surface-variant ml-2 hidden sm:inline">/ Secrétariat &amp; Administration</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md">Démonstration</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-4 md:px-6 py-8 flex flex-col gap-8">
+
+      <!-- Basic Statistics -->
+      <section aria-label="Statistiques de démonstration" class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface-variant">En attente</span>
+          <span id="stat-pending" class="font-headline text-headline-lg text-warning tabular-nums">2</span>
+        </div>
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface-variant">Approuvées</span>
+          <span id="stat-approved" class="font-headline text-headline-lg text-success tabular-nums">2</span>
+        </div>
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface-variant">Reportées</span>
+          <span id="stat-rescheduled" class="font-headline text-headline-lg text-light-primary tabular-nums">1</span>
+        </div>
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-5 flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-on-surface-variant">Refusées</span>
+          <span id="stat-rejected" class="font-headline text-headline-lg text-light-error tabular-nums">1</span>
+        </div>
+      </section>
+
+      <!-- Filters & Appointment Requests Table -->
+      <section class="bg-light-surface border border-light-outline-variant rounded-lg p-6 flex flex-col gap-6 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-md text-light-on-surface">Demandes de rendez-vous (données de démonstration)</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Limité aux informations administratives nécessaires au rappel du patient.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <select id="admin-filter-spec" onchange="renderAdminTable()" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-sm">
+              <option value="all">Toutes spécialités</option>
+              <option value="Scanner (TDM)">Scanner (TDM)</option>
+              <option value="Échographie et Doppler">Échographie et Doppler</option>
+              <option value="Analyses médicales">Analyses médicales</option>
+              <option value="Pédiatrie">Pédiatrie</option>
+              <option value="Médecine interne">Médecine interne</option>
+            </select>
+            <select id="admin-filter-status" onchange="renderAdminTable()" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-sm">
+              <option value="all">Tous statuts</option>
+              <option value="pending">En attente</option>
+              <option value="approved">Approuvé</option>
+              <option value="rescheduled">Reporté</option>
+              <option value="rejected">Refusé</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="w-full overflow-x-auto border border-light-outline-variant rounded-md">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Réf.</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Demandeur (Démo)</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Spécialité &amp; Praticien</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Créneau souhaité</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Statut</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Doctor Schedule Management (Editable Placeholders) -->
+      <section class="bg-light-surface border border-light-outline-variant rounded-lg p-6 flex flex-col gap-4 shadow-sm">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface">Gestion des plannings praticiens (à confirmer)</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Permet au secrétariat de définir les jours et créneaux ouverts pour les 10 membres de l&#39;équipe.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="border border-light-outline-variant rounded-md p-4 flex flex-col gap-2 bg-light-surface-container-low">
+            <div class="font-title text-title-md text-light-on-surface">Dr. [Nom à confirmer 01]</div>
+            <div class="font-body text-body-sm text-light-primary">Médecine nucléaire</div>
+            <div class="font-mono text-mono-md text-light-on-surface-variant">Dim–Jeu : 08:30–16:00 [À confirmer]</div>
+          </div>
+          <div class="border border-light-outline-variant rounded-md p-4 flex flex-col gap-2 bg-light-surface-container-low">
+            <div class="font-title text-title-md text-light-on-surface">Dr. [Nom à confirmer 02]</div>
+            <div class="font-body text-body-sm text-light-primary">Radiologie &amp; Scanner (TDM)</div>
+            <div class="font-mono text-mono-md text-light-on-surface-variant">Dim–Jeu : 08:30–16:00 [À confirmer]</div>
+          </div>
+          <div class="border border-light-outline-variant rounded-md p-4 flex flex-col gap-2 bg-light-surface-container-low">
+            <div class="font-title text-title-md text-light-on-surface">Dr. [Nom à confirmer 08]</div>
+            <div class="font-body text-body-sm text-light-primary">Pédiatrie</div>
+            <div class="font-mono text-mono-md text-light-on-surface-variant">Sur confirmation secrétariat</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const requests = [
+      { id: "DEM-101", name: "Patient Démo A", phone: "0550 XX XX 01", specialty: "Scanner (TDM)", doctor: "Dr. [À confirmer 02]", date: "2026-12-07 10:30", status: "pending" },
+      { id: "DEM-102", name: "Patient Démo B", phone: "0661 XX XX 02", specialty: "Pédiatrie", doctor: "Dr. [À confirmer 08]", date: "2026-12-07 11:30", status: "pending" },
+      { id: "DEM-103", name: "Patient Démo C", phone: "0770 XX XX 03", specialty: "Échographie et Doppler", doctor: "Dr. [À confirmer 03]", date: "2026-12-06 09:30", status: "approved" },
+      { id: "DEM-104", name: "Patient Démo D", phone: "0552 XX XX 04", specialty: "Analyses médicales", doctor: "Dr. [À confirmer 04]", date: "2026-12-06 08:30", status: "approved" },
+      { id: "DEM-105", name: "Patient Démo E", phone: "0663 XX XX 05", specialty: "Médecine interne", doctor: "Dr. [À confirmer 06]", date: "2026-12-09 15:00", status: "rescheduled" },
+      { id: "DEM-106", name: "Patient Démo F", phone: "0771 XX XX 06", specialty: "Scanner (TDM)", doctor: "Dr. [À confirmer 02]", date: "2026-12-08 14:00", status: "rejected" }
+    ];
+
+    const badgeMap = {
+      pending: { label: "En attente", cls: "bg-warning text-on-warning" },
+      approved: { label: "Approuvé", cls: "bg-success text-on-success" },
+      rescheduled: { label: "Reporté", cls: "bg-light-secondary-container text-light-on-secondary-container" },
+      rejected: { label: "Refusé", cls: "bg-light-error-container text-light-on-error-container" }
+    };
+
+    function updateStatus(id, newStatus) {
+      const item = requests.find(r => r.id === id);
+      if (item) { item.status = newStatus; renderAdminTable(); }
+    }
+
+    function renderAdminTable() {
+      const spec = document.getElementById('admin-filter-spec').value;
+      const st = document.getElementById('admin-filter-status').value;
+
+      document.getElementById('stat-pending').textContent = requests.filter(r => r.status === 'pending').length;
+      document.getElementById('stat-approved').textContent = requests.filter(r => r.status === 'approved').length;
+      document.getElementById('stat-rescheduled').textContent = requests.filter(r => r.status === 'rescheduled').length;
+      document.getElementById('stat-rejected').textContent = requests.filter(r => r.status === 'rejected').length;
+
+      const filtered = requests.filter(r => (spec === 'all' || r.specialty === spec) && (st === 'all' || r.status === st));
+      const tbody = document.getElementById('admin-tbody');
+      tbody.innerHTML = filtered.map(r => {
+        const b = badgeMap[r.status];
+        return `<tr class="hover:bg-light-surface-container-low">
+          <td class="px-4 py-3.5 font-mono text-mono-md tabular-nums">${r.id}</td>
+          <td class="px-4 py-3.5">
+            <div class="font-label text-label-md text-light-on-surface">${r.name}</div>
+            <div class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">${r.phone}</div>
+          </td>
+          <td class="px-4 py-3.5">
+            <div class="font-body text-body-md text-light-on-surface">${r.specialty}</div>
+            <div class="font-body text-body-sm text-light-on-surface-variant">${r.doctor}</div>
+          </td>
+          <td class="px-4 py-3.5 font-mono text-mono-md tabular-nums">${r.date}</td>
+          <td class="px-4 py-3.5"><span class="inline-flex px-2.5 py-1 rounded-full font-label text-label-md ${b.cls}">${b.label}</span></td>
+          <td class="px-4 py-3.5">
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" onclick="updateStatus('${r.id}', 'approved')" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-secondary-container">Approuver</button>
+              <button type="button" onclick="updateStatus('${r.id}', 'rescheduled')" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-on-surface hover:bg-light-surface-container">Reporter</button>
+              <button type="button" onclick="updateStatus('${r.id}', 'rejected')" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-error hover:bg-light-error-container">Refuser</button>
+            </div>
+          </td>
+        </tr>`;
+      }).join('');
+    }
+
+    renderAdminTable();
+  </script>
+
+
+</body></html>

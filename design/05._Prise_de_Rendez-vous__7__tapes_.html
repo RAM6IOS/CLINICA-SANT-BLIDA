@@ -1,0 +1,507 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demande de Rendez-vous — Clinica Santé Blida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1af87280664b0aeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-green': '#166534',
+        'brand-emerald': '#2E7D32',
+        'emergency-red': '#BA1A1A',
+        'success': '#1F6C3A',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#004C22',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#166534',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#49654D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E4F0E5',
+        'light-on-secondary-container': '#1B3621',
+        'light-tertiary': '#722736',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFECED',
+        'light-on-tertiary-container': '#5C1626',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#181D18',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E0E4DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F9F7',
+        'light-surface-container': '#EEF2EE',
+        'light-surface-container-high': '#E6E9E2',
+        'light-surface-container-highest': '#DCE1DA',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#E4ECE4',
+        'light-on-surface-variant': '#404940',
+        'light-outline': '#707A6F',
+        'light-outline-variant': '#D4DDD5',
+        'light-inverse-surface': '#2D322D',
+        'light-inverse-on-surface': '#EEF2EB',
+        'light-inverse-primary': '#8BD79B',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Yrsa:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[dir="rtl"] body { font-family: 'Noto Sans Arabic', 'Lato', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Emergency Notice Strip -->
+    <div class="bg-light-error-container text-light-on-error-container border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">emergency</span>
+          <span data-design-text-token="label-md" data-i18n="top_emergency" class="font-label text-label-md">
+            Urgences médicales 24h/24 — Ne pas utiliser ce formulaire en cas d&#39;urgence. Appelez directement :
+          </span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">+213 (0) 25 XX XX XX [Urgences]</span>
+        </div>
+        <a href="../contact/Contact.html" class="font-label text-label-md underline hover:opacity-80">Contacts d&#39;urgence</a>
+      </div>
+    </div>
+
+    <!-- Shared Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 h-20 flex items-center justify-between gap-2">
+        <a href="../accueil/Accueil.html" class="flex items-center gap-3 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVLL1H5-ytbqBpPjKHu_Pl4t4ZWddHLch_B3po6FkE9I1Ut86dzMQErrpApdGy15-cL7iI3uBa39y8_mI2h6gwN-fSn5P4fwpg0Xa7ELD-dDu8XXeaz1UYRplp2wycp4vxhS-kqBs6Bo7CEGzSrrsR-Irz8ENDYcckfL7hQFzKIRvI114mfuPCaXcGXuMLbmizXkwZgIM4oRhJOKRa_B9Evj_F6b3R04gLdtm0Bf5Q54dHsNCA5CU7522T" alt="Logo Clinica Santé Blida" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="5af66c6eb357cd6e===../../uploads/download-1-797894.jpg">
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tracking-tight truncate">CLINICA SANTÉ BLIDA</span>
+            <span data-design-text-token="label-md" data-i18n="brand_sub" class="font-label text-label-md text-light-on-surface-variant truncate">Centre de diagnostic médical</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-6">
+          <a href="../accueil/Accueil.html" data-i18n="nav_home" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Accueil</a>
+          <a href="../a-propos/APropos.html" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">À propos</a>
+          <a href="../specialites/SpecialitesMedicales.html" data-i18n="nav_specialties" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Spécialités</a>
+          <a href="../equipe-medicale/EquipeMedicale.html" data-i18n="nav_team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Équipe médicale</a>
+          <a href="../contact/Contact.html" data-i18n="nav_contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <div class="inline-flex items-center rounded border border-light-outline-variant bg-light-surface-container-low p-0.5" role="group" aria-label="Sélecteur de langue">
+            <button type="button" onclick="setLanguage(&#39;fr&#39;)" id="btn-lang-fr" class="px-2.5 py-1 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary">FR</button>
+            <button type="button" onclick="setLanguage(&#39;ar&#39;)" id="btn-lang-ar" class="px-2.5 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant">العربية</button>
+          </div>
+          <a href="../accueil/Accueil.html" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Retour</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 bg-light-surface-container-low">
+      <div class="max-w-3xl mx-auto px-4 md:px-6 py-10 flex flex-col gap-6">
+
+        <!-- Title & Clear Pending Approval Notice -->
+        <div class="flex flex-col gap-2">
+          <h1 data-design-text-token="headline-lg" data-i18n="book_title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Demande de rendez-vous
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Ce formulaire enregistre une <strong>demande de rendez-vous</strong> (et non une confirmation automatique). Le secrétariat médical vous contactera par téléphone pour confirmer le créneau.
+          </p>
+        </div>
+
+        <!-- 7-Step Progress Indicator -->
+        <nav aria-label="Étapes de la demande" class="bg-light-surface border border-light-outline-variant rounded-md p-4">
+          <div class="flex items-center justify-between gap-2 overflow-x-auto" id="step-pills">
+            <!-- Rendered by JS -->
+          </div>
+        </nav>
+
+        <!-- Booking Card -->
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg p-6 md:p-8 shadow-sm">
+          <div id="step-container" class="flex flex-col gap-6">
+            <!-- Active step rendered by JS -->
+          </div>
+
+          <div id="step-error" class="hidden mt-4 p-3 rounded bg-light-error-container text-light-on-error-container font-label text-label-md" role="alert"></div>
+
+          <div id="step-nav" class="mt-8 pt-6 border-t border-light-outline-variant flex items-center justify-between gap-4">
+            <button type="button" id="btn-prev" onclick="prevStep()" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              <span>Précédent</span>
+            </button>
+            <button type="button" id="btn-next" onclick="nextStep()" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+              <span id="btn-next-label">Continuer</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant py-6 px-4 md:px-6">
+      <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-between gap-4 text-body-sm text-light-on-surface-variant">
+        <span>Clinica Santé Blida — Cité des Frères Hadji, N°4, Bab Dzair, Blida</span>
+        <span>Aucune donnée médicale sensible n&#39;est collectée sur ce formulaire public.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const specialties = [
+      "Médecine nucléaire", "Scintigraphie", "Radiologie conventionnelle",
+      "Scanner (TDM)", "Échographie et Doppler", "Analyses médicales",
+      "Médecine générale", "Médecine interne", "Orthopédie", "Pédiatrie", "Pneumologie"
+    ];
+
+    const doctorsBySpecialty = {
+      "Médecine nucléaire": ["Dr. [Nom à confirmer 01] — Médecine nucléaire"],
+      "Scintigraphie": ["Dr. [Nom à confirmer 01] — Scintigraphie"],
+      "Radiologie conventionnelle": ["Dr. [Nom à confirmer 02] — Radiologie"],
+      "Scanner (TDM)": ["Dr. [Nom à confirmer 02] — Scanner (TDM)"],
+      "Échographie et Doppler": ["Dr. [Nom à confirmer 03] — Échographie & Doppler"],
+      "Analyses médicales": ["Dr. [Nom à confirmer 04] — Biologie médicale"],
+      "Médecine générale": ["Dr. [Nom à confirmer 05] — Médecine générale", "Dr. [Nom à confirmer 10] — Médecine générale"],
+      "Médecine interne": ["Dr. [Nom à confirmer 06] — Médecine interne"],
+      "Orthopédie": ["Dr. [Nom à confirmer 07] — Orthopédie"],
+      "Pédiatrie": ["Dr. [Nom à confirmer 08] — Pédiatrie"],
+      "Pneumologie": ["Dr. [Nom à confirmer 09] — Pneumologie"]
+    };
+
+    const dates = [
+      { label: "Dim. 06 Déc.", value: "2026-12-06", available: true },
+      { label: "Lun. 07 Déc.", value: "2026-12-07", available: true },
+      { label: "Mar. 08 Déc.", value: "2026-12-08", available: false },
+      { label: "Mer. 09 Déc.", value: "2026-12-09", available: true },
+      { label: "Jeu. 10 Déc.", value: "2026-12-10", available: true },
+      { label: "Ven. 11 Déc.", value: "2026-12-11", available: false },
+      { label: "Sam. 12 Déc.", value: "2026-12-12", available: true }
+    ];
+
+    const times = [
+      { label: "08:30", available: true },
+      { label: "09:30", available: false },
+      { label: "10:30", available: true },
+      { label: "11:30", available: true },
+      { label: "14:00", available: false },
+      { label: "15:00", available: true },
+      { label: "16:00", available: true }
+    ];
+
+    const state = {
+      step: 1,
+      specialty: "Scanner (TDM)",
+      doctor: "Dr. [Nom à confirmer 02] — Scanner (TDM)",
+      date: "2026-12-07",
+      time: "10:30",
+      fullName: "",
+      phone: "",
+      consent: false
+    };
+
+    const stepLabels = ["Spécialité", "Praticien", "Date", "Horaire", "Coordonnées", "Vérification", "Confirmation"];
+
+    function renderPills() {
+      const container = document.getElementById('step-pills');
+      container.innerHTML = stepLabels.map((lbl, idx) => {
+        const n = idx + 1;
+        const active = n === state.step;
+        const done = n < state.step;
+        const cls = active
+          ? 'bg-light-primary text-light-on-primary'
+          : done
+            ? 'bg-light-secondary-container text-light-on-secondary-container'
+            : 'bg-light-surface-container-low text-light-on-surface-variant';
+        return `<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full shrink-0 ${cls}">
+          <span class="font-mono text-mono-md tabular-nums">${n}</span>
+          <span class="font-label text-label-md">${lbl}</span>
+        </div>`;
+      }).join('');
+    }
+
+    function renderStep() {
+      renderPills();
+      const el = document.getElementById('step-container');
+      const err = document.getElementById('step-error');
+      err.classList.add('hidden');
+
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      const btnNextLbl = document.getElementById('btn-next-label');
+      const stepNav = document.getElementById('step-nav');
+
+      btnPrev.classList.toggle('invisible', state.step === 1);
+      stepNav.classList.toggle('hidden', state.step === 7);
+
+      if (state.step === 1) {
+        btnNextLbl.textContent = "Continuer";
+        el.innerHTML = `
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-1">Étape 1 : Choisissez la spécialité médicale</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Sélectionnez le service concerné par votre demande.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${specialties.map(s => {
+              const sel = state.specialty === s;
+              return `<button type="button" onclick="selectSpecialty('${s}')" class="p-4 rounded-md text-left border flex items-center justify-between transition-colors ${sel ? 'bg-light-secondary-container border-2 border-light-primary text-light-on-secondary-container' : 'bg-light-surface border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low'}">
+                <span class="font-title text-title-md">${s}</span>
+                ${sel ? '<span class="material-symbols-outlined text-light-primary text-[20px]">check_circle</span>' : ''}
+              </button>`;
+            }).join('')}
+          </div>
+        `;
+      } else if (state.step === 2) {
+        btnNextLbl.textContent = "Continuer";
+        const docs = doctorsBySpecialty[state.specialty] || [];
+        if (!docs.includes(state.doctor)) state.doctor = docs[0] || "";
+        el.innerHTML = `
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-1">Étape 2 : Sélectionnez un praticien (${state.specialty})</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Emplacements réservés en attente de confirmation des noms par la clinique.</p>
+          </div>
+          <div class="flex flex-col gap-3">
+            ${docs.map(d => {
+              const sel = state.doctor === d;
+              return `<button type="button" onclick="selectDoctor('${d}')" class="p-4 rounded-md text-left border flex items-center justify-between ${sel ? 'bg-light-secondary-container border-2 border-light-primary text-light-on-secondary-container' : 'bg-light-surface border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low'}">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-light-primary text-[22px]">person</span>
+                  <span class="font-title text-title-md">${d}</span>
+                </div>
+                ${sel ? '<span class="material-symbols-outlined text-light-primary text-[20px]">check_circle</span>' : ''}
+              </button>`;
+            }).join('')}
+          </div>
+        `;
+      } else if (state.step === 3) {
+        btnNextLbl.textContent = "Continuer";
+        el.innerHTML = `
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-1">Étape 3 : Date souhaitée</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Les dates grisées représentent des créneaux indisponibles (données de démonstration).</p>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            ${dates.map(d => {
+              const sel = state.date === d.value;
+              if (!d.available) {
+                return `<button type="button" disabled class="p-3.5 rounded-md border border-light-outline-variant bg-light-surface-container text-light-on-surface-variant opacity-50 cursor-not-allowed flex flex-col items-center gap-1">
+                  <span class="font-label text-label-md">${d.label}</span>
+                  <span class="font-body text-body-sm">Indisponible</span>
+                </button>`;
+              }
+              return `<button type="button" onclick="selectDate('${d.value}')" class="p-3.5 rounded-md border flex flex-col items-center gap-1 ${sel ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low'}">
+                <span class="font-label text-label-lg">${d.label}</span>
+                <span class="font-body text-body-sm">${sel ? 'Sélectionné' : 'Souhaitable'}</span>
+              </button>`;
+            }).join('')}
+          </div>
+        `;
+      } else if (state.step === 4) {
+        btnNextLbl.textContent = "Continuer";
+        el.innerHTML = `
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-1">Étape 4 : Horaire souhaité</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">L'horaire exact sera confirmé par téléphone selon le planning réel du praticien.</p>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            ${times.map(t => {
+              const sel = state.time === t.label;
+              if (!t.available) {
+                return `<button type="button" disabled class="p-3.5 rounded-md border border-light-outline-variant bg-light-surface-container text-light-on-surface-variant opacity-50 cursor-not-allowed font-mono text-mono-md tabular-nums">
+                  ${t.label} (Indisp.)
+                </button>`;
+              }
+              return `<button type="button" onclick="selectTime('${t.label}')" class="p-3.5 rounded-md border font-mono text-mono-md tabular-nums ${sel ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low'}">
+                ${t.label}
+              </button>`;
+            }).join('')}
+          </div>
+        `;
+      } else if (state.step === 5) {
+        btnNextLbl.textContent = "Vérifier la demande";
+        el.innerHTML = `
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-1">Étape 5 : Vos coordonnées</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Merci de n'indiquer aucun symptôme, diagnostic ou dossier médical.</p>
+          </div>
+          <div class="flex flex-col gap-5">
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-light-on-surface">Nom complet *</span>
+              <input type="text" id="input-fullname" value="${state.fullName}" placeholder="Ex. Amine Benali" class="w-full px-4 py-3 rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-light-on-surface">Numéro de téléphone *</span>
+              <input type="tel" inputmode="numeric" id="input-phone" value="${state.phone}" placeholder="05XX XX XX XX" class="w-full px-4 py-3 rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex items-start gap-3 p-4 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+              <input type="checkbox" id="input-consent" ${state.consent ? 'checked' : ''} class="mt-1 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface-variant">
+                J'accepte que ces coordonnées soient utilisées par Clinica Santé Blida uniquement pour traiter et confirmer ma demande de rendez-vous.
+              </span>
+            </label>
+          </div>
+        `;
+      } else if (state.step === 6) {
+        btnNextLbl.textContent = "Envoyer la demande";
+        el.innerHTML = `
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-1">Étape 6 : Récapitulatif de votre demande</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Vérifiez les informations avant l'envoi au secrétariat.</p>
+          </div>
+          <dl class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-5 flex flex-col gap-3 divide-y divide-light-outline-variant">
+            <div class="pt-1 flex justify-between gap-4"><dt class="text-body-sm text-light-on-surface-variant">Spécialité</dt><dd class="font-label text-label-lg text-light-on-surface">${state.specialty}</dd></div>
+            <div class="pt-3 flex justify-between gap-4"><dt class="text-body-sm text-light-on-surface-variant">Praticien</dt><dd class="font-label text-label-lg text-light-on-surface">${state.doctor}</dd></div>
+            <div class="pt-3 flex justify-between gap-4"><dt class="text-body-sm text-light-on-surface-variant">Date souhaitée</dt><dd class="font-mono text-mono-md text-light-on-surface tabular-nums">${state.date}</dd></div>
+            <div class="pt-3 flex justify-between gap-4"><dt class="text-body-sm text-light-on-surface-variant">Horaire souhaité</dt><dd class="font-mono text-mono-md text-light-on-surface tabular-nums">${state.time}</dd></div>
+            <div class="pt-3 flex justify-between gap-4"><dt class="text-body-sm text-light-on-surface-variant">Patient</dt><dd class="font-label text-label-lg text-light-on-surface">${state.fullName}</dd></div>
+            <div class="pt-3 flex justify-between gap-4"><dt class="text-body-sm text-light-on-surface-variant">Téléphone</dt><dd class="font-mono text-mono-md text-light-on-surface tabular-nums">${state.phone}</dd></div>
+          </dl>
+        `;
+      } else if (state.step === 7) {
+        el.innerHTML = `
+          <div class="flex flex-col items-center text-center gap-4 py-4">
+            <div class="w-14 h-14 rounded-full bg-light-secondary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[32px]">schedule</span>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-warning text-on-warning font-label text-label-md">Statut : En attente de validation</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Demande enregistrée</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              Votre demande pour <strong>${state.specialty}</strong> (${state.date} à ${state.time}) a bien été transmise. <strong>Ce rendez-vous n'est pas encore confirmé</strong> : le secrétariat de Clinica Santé Blida vous contactera au <span class="font-mono tabular-nums">${state.phone}</span> pour validation.
+            </p>
+            <div class="pt-4 flex flex-wrap justify-center gap-3">
+              <a href="../accueil/Accueil.html" class="px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Retour à l'accueil</a>
+              <button type="button" onclick="resetFlow()" class="px-5 py-3 rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">Nouvelle demande</button>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function selectSpecialty(s) { state.specialty = s; renderStep(); }
+    function selectDoctor(d) { state.doctor = d; renderStep(); }
+    function selectDate(d) { state.date = d; renderStep(); }
+    function selectTime(t) { state.time = t; renderStep(); }
+
+    function nextStep() {
+      const err = document.getElementById('step-error');
+      if (state.step === 5) {
+        state.fullName = document.getElementById('input-fullname').value.trim();
+        state.phone = document.getElementById('input-phone').value.trim();
+        state.consent = document.getElementById('input-consent').checked;
+        if (!state.fullName || !state.phone) {
+          err.textContent = "Veuillez renseigner votre nom complet et votre numéro de téléphone.";
+          err.classList.remove('hidden');
+          return;
+        }
+        if (!state.consent) {
+          err.textContent = "Veuillez cocher la case de consentement pour poursuivre.";
+          err.classList.remove('hidden');
+          return;
+        }
+      }
+      if (state.step < 7) {
+        state.step++;
+        renderStep();
+      }
+    }
+
+    function prevStep() {
+      if (state.step > 1) {
+        state.step--;
+        renderStep();
+      }
+    }
+
+    function resetFlow() {
+      state.step = 1;
+      state.fullName = "";
+      state.phone = "";
+      state.consent = false;
+      renderStep();
+    }
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('btn-lang-fr').className = lang === 'fr' ? 'px-2.5 py-1 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary' : 'px-2.5 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant';
+      document.getElementById('btn-lang-ar').className = lang === 'ar' ? 'px-2.5 py-1 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary' : 'px-2.5 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant';
+    }
+
+    renderStep();
+  </script>
+
+
+</body></html>

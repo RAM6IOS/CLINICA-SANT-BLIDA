@@ -1,0 +1,659 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil — Clinica Santé Blida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1af87280664b0aeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-green': '#166534',
+        'brand-emerald': '#2E7D32',
+        'emergency-red': '#BA1A1A',
+        'success': '#1F6C3A',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#004C22',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#166534',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#49654D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E4F0E5',
+        'light-on-secondary-container': '#1B3621',
+        'light-tertiary': '#722736',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFECED',
+        'light-on-tertiary-container': '#5C1626',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#181D18',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E0E4DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F9F7',
+        'light-surface-container': '#EEF2EE',
+        'light-surface-container-high': '#E6E9E2',
+        'light-surface-container-highest': '#DCE1DA',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#E4ECE4',
+        'light-on-surface-variant': '#404940',
+        'light-outline': '#707A6F',
+        'light-outline-variant': '#D4DDD5',
+        'light-inverse-surface': '#2D322D',
+        'light-inverse-on-surface': '#EEF2EB',
+        'light-inverse-primary': '#8BD79B',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Yrsa:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[dir="rtl"] body { font-family: 'Noto Sans Arabic', 'Lato', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Emergency Notice Strip (clearly separated from routine booking) -->
+    <div class="bg-light-error-container text-light-on-error-container border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">emergency</span>
+          <span data-design-text-token="label-md" data-i18n="top_emergency" class="font-label text-label-md">
+            Urgences médicales 24h/24 (selon annuaires publics) — Contact téléphonique direct uniquement :
+          </span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">+213 (0) 25 XX XX XX [À confirmer]</span>
+        </div>
+        <a href="../contact/Contact.html" class="font-label text-label-md underline hover:opacity-80" data-i18n="top_emergency_link">
+          Voir les accès &amp; numéros
+        </a>
+      </div>
+    </div>
+
+    <!-- Shared Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 h-20 flex items-center justify-between gap-4">
+        <a href="Accueil.html" class="flex items-center gap-3 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVLL1H5-ytbqBpPjKHu_Pl4t4ZWddHLch_B3po6FkE9I1Ut86dzMQErrpApdGy15-cL7iI3uBa39y8_mI2h6gwN-fSn5P4fwpg0Xa7ELD-dDu8XXeaz1UYRplp2wycp4vxhS-kqBs6Bo7CEGzSrrsR-Irz8ENDYcckfL7hQFzKIRvI114mfuPCaXcGXuMLbmizXkwZgIM4oRhJOKRa_B9Evj_F6b3R04gLdtm0Bf5Q54dHsNCA5CU7522T" alt="Logo Clinica Santé Blida" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="5af66c6eb357cd6e===../../uploads/download-1-797894.jpg">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tracking-tight">CLINICA SANTÉ BLIDA</span>
+            <span data-design-text-token="label-md" data-i18n="brand_sub" class="font-label text-label-md text-light-on-surface-variant">Centre de diagnostic médical</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-6">
+          <a href="Accueil.html" data-i18n="nav_home" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Accueil</a>
+          <a href="../a-propos/APropos.html" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">À propos</a>
+          <a href="../specialites/SpecialitesMedicales.html" data-i18n="nav_specialties" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Spécialités</a>
+          <a href="../equipe-medicale/EquipeMedicale.html" data-i18n="nav_team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Équipe médicale</a>
+          <a href="../contact/Contact.html" data-i18n="nav_contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Actions: Language Switcher + CTA -->
+        <div class="flex items-center gap-3">
+          <div class="inline-flex items-center rounded border border-light-outline-variant bg-light-surface-container-low p-0.5" role="group" aria-label="Sélecteur de langue">
+            <button type="button" onclick="setLanguage(&#39;fr&#39;)" id="btn-lang-fr" class="px-2.5 py-1 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">FR</button>
+            <button type="button" onclick="setLanguage(&#39;ar&#39;)" id="btn-lang-ar" class="px-2.5 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">العربية</button>
+          </div>
+
+          <a href="../rendez-vous/PriseDeRendezVous.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg" data-i18n="nav_cta" class="font-label text-label-lg">Prendre rendez-vous</span>
+          </a>
+
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Ouvrir le menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-4 py-4">
+        <nav class="flex flex-col gap-3">
+          <a href="Accueil.html" data-i18n="nav_home" class="font-label text-label-lg text-light-primary py-2">Accueil</a>
+          <a href="../a-propos/APropos.html" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface py-2">À propos</a>
+          <a href="../specialites/SpecialitesMedicales.html" data-i18n="nav_specialties" class="font-label text-label-lg text-light-on-surface py-2">Spécialités</a>
+          <a href="../equipe-medicale/EquipeMedicale.html" data-i18n="nav_team" class="font-label text-label-lg text-light-on-surface py-2">Équipe médicale</a>
+          <a href="../contact/Contact.html" data-i18n="nav_contact" class="font-label text-label-lg text-light-on-surface py-2">Contact</a>
+          <a href="../rendez-vous/PriseDeRendezVous.html" data-i18n="nav_cta" class="mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Prendre rendez-vous</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" data-i18n="hero_badge" class="font-label text-label-md">Bab Dzair, Blida — Algérie</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" data-i18n="hero_title" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Votre santé mérite une prise en charge attentive.
+            </h1>
+
+            <p data-design-text-token="body-lg" data-i18n="hero_subtitle" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Un centre de diagnostic et de soins pluridisciplinaires à Blida.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../rendez-vous/PriseDeRendezVous.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg" data-i18n="hero_cta_primary" class="font-label text-label-lg">Prendre rendez-vous</span>
+              </a>
+
+              <a href="../specialites/SpecialitesMedicales.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-surface border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-i18n="hero_cta_secondary" class="font-label text-label-lg">Découvrir nos spécialités</span>
+              </a>
+            </div>
+
+            <p data-design-text-token="body-sm" data-i18n="hero_note" class="font-body text-body-sm text-light-on-surface-variant">
+              Les demandes de rendez-vous en ligne sont soumises à la validation du secrétariat médical.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiprblruZfSOQdPawd2_HFneI3u7MLE1AvoYO-0VWJ8cBJmDqUfmJRURt5IibEmJHZD6CFVfcdqzNjk4_s_5kOVUbgIhO-8y3bpUM9PPPHjp-_nzpqbwKVMDp3B1XcHw-B2UUqs0Im4wGm9FZE6IL0KBTPvuneEiuAO7Xk0VSz54n7KSJvZHJmHxAzTKjl7iFWLjD9UoU4-4Z7kVRn7LfXmCM_cW_cwf5STwblO_guKcB5zXWT4sd_8myqRCNQ79hp" alt="Accueil et espace de diagnostic de Clinica Santé Blida" class="w-full h-72 md:h-96 object-cover" data-stitch-original-src="c06ee143e86c7300===../../images/hero_diagnostic_center.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Quick Access to Verified Medical Specialties -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12 md:py-16 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <h2 data-design-text-token="headline-lg" data-i18n="spec_heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Accès rapide aux spécialités vérifiées
+              </h2>
+              <p data-design-text-token="body-md" data-i18n="spec_sub" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Consultations médicales, imagerie diagnostique et biologie médicale réunies au sein d&#39;un même établissement.
+              </p>
+            </div>
+            <a href="../specialites/SpecialitesMedicales.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline shrink-0">
+              <span data-i18n="spec_all">Voir toutes les fiches</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 items-stretch">
+            <a href="../specialites/SpecialitesMedicales.html#medecine-nucleaire" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">science</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Médecine nucléaire</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#scintigraphie" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">flare</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Scintigraphie</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#radiologie" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">radiology</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Radiologie conventionnelle</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#scanner" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">medical_services</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Scanner (TDM)</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#echographie" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">monitor_heart</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Échographie et Doppler</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#analyses" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">biotech</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Analyses médicales</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#medecine-generale" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">stethoscope</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Médecine générale</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#medecine-interne" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">clinical_notes</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Médecine interne</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#orthopedie" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">orthopedics</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Orthopédie</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#pediatrie" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">child_care</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pédiatrie</span>
+            </a>
+            <a href="../specialites/SpecialitesMedicales.html#pneumologie" class="bg-light-surface border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:border-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">pulmonology</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pneumologie</span>
+            </a>
+            <a href="#urgences" class="bg-light-error-container border border-light-outline-variant rounded-md p-4 flex items-center gap-3 hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-light-on-error-container text-[22px]" aria-hidden="true">emergency</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-error-container">Urgences médicales (24h/24)</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Featured Diagnostic Services -->
+      <section class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12 md:py-16 flex flex-col gap-8">
+          <div class="flex flex-col gap-2">
+            <h2 data-design-text-token="headline-lg" data-i18n="diag_heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Pôles diagnostiques principaux
+            </h2>
+            <p data-design-text-token="body-md" data-i18n="diag_sub" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Des examens réalisés sur orientation médicale. Les descriptions détaillées et modalités pratiques sont en cours de validation par la clinique.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXc7q9hC0g003ng-8laku_siKC9aw8IQHsVHlP1sB-RgMUnvDf_Sd-IOFAtpE_7RMgP92F2hRhhuly2QCiO_eaSXy5ASyEdyUrVvccA0KRf2Xym-15Seeh0Xj35eU1DyddMDljPrtDphyXXgpokX_8rMvCxrnt3Wk1GYJhyotIp0wbUwwpwQKwqMTQJmIdiIitW3OTMh3dSjIO6wU0aZmRwp0OKehCBYfhlOUw0Wc37AGd6Ung7GxjVMdK4w" alt="Salle de Scanner TDM et radiologie" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="02d3dfa0692b685d===../../images/imaging_radiology.jpg">
+                <div class="p-6 flex flex-col gap-3">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Imagerie médicale</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Scanner (TDM), Radiologie &amp; Médecine nucléaire</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Regroupe le Scanner (TDM), la radiologie conventionnelle, la scintigraphie et la médecine nucléaire. [Description à valider par la clinique]
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="../rendez-vous/PriseDeRendezVous.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
+                  <span>Demander un rendez-vous</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-iL-EPVcUvgt_qVg6t3bN5TgDL97JppImmHCc2fVxpLRERRMs043otLcaHfsmGSM24KFNlAfhU3b6t1EU8HOaGkIdftlTH56FAsqbO0TA3DY9tduj2SBmEAQPW73xUCbj6JYJprxgYJfplF6K_9RhobqP1XTb3fhDOFCh81svPdPMoj8OohTZRSO6NM__zx0Fx6khw3_Rb1y8H2xoZfFnKSlwzkC1wE-m-hQRQ1d6ySrohzYchj2pN5jHyjaEs8k03w" alt="Salle d&#39;échographie et Doppler" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="7ab125c4106dfa5e===../../images/ultrasound_consultation.jpg">
+                <div class="p-6 flex flex-col gap-3">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Explorations</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Échographie et Doppler</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Examens échographiques et explorations Doppler vasculaires sur rendez-vous. [Protocole et créneaux à confirmer par la clinique]
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="../rendez-vous/PriseDeRendezVous.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
+                  <span>Demander un rendez-vous</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIc7pTDOVGZ17KtbnL9jHBQFBY8nCrJh-exDDi3RvCPu-STTVUyTC_dOu2PevApSp_iIKU8Yhne6E4FKzw1Kzexk1aXYrmS8N_pwnoT2vULI_PaG3Gs2Ynp1kPjA-AMOiLRFs8u_-JnBuXNmamnBJGsBt4zqH_l261cJ3tq3wHsACseemBVK4edpB7Ehg45nUswSrQIWhJhAj6ljceLQpR2OuSLtophbDPXbrZkD50_JDPlI8s" alt="Laboratoire d&#39;analyses médicales" class="w-full h-48 object-cover border-b border-light-outline-variant" data-stitch-original-src="1bfe69975bbaca77===../../images/medical_lab.jpg">
+                <div class="p-6 flex flex-col gap-3">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Biologie</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Analyses médicales</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    Prélèvements et analyses biologiques au sein du centre. [Horaires de prélèvement à jeun à confirmer par la clinique]
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="../rendez-vous/PriseDeRendezVous.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
+                  <span>Demander un rendez-vous</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Medical Team Preview (Editable Placeholders) -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12 md:py-16 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span data-design-text-token="label-md" class="font-label text-label-md">10 praticiens répertoriés — Profils à confirmer</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" data-i18n="team_heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Équipe médicale pluridisciplinaire
+              </h2>
+              <p data-design-text-token="body-md" data-i18n="team_sub" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Le centre répertorie 10 membres dans son équipe médicale. Les noms et plannings ci-dessous sont des emplacements réservés en attente de validation.
+              </p>
+            </div>
+            <a href="../equipe-medicale/EquipeMedicale.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline shrink-0">
+              <span>Voir les 10 profils</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[24px]" aria-hidden="true">person</span>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dr. [Nom à confirmer 01]</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Médecine interne</p>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Planning de consultation : à confirmer par la direction médicale.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sur demande de RDV</span>
+                <a href="../rendez-vous/PriseDeRendezVous.html" class="font-label text-label-lg text-light-primary hover:underline">Demander un RDV</a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[24px]" aria-hidden="true">person</span>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dr. [Nom à confirmer 02]</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Radiologie &amp; Scanner (TDM)</p>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Planning de consultation : à confirmer par la direction médicale.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sur demande de RDV</span>
+                <a href="../rendez-vous/PriseDeRendezVous.html" class="font-label text-label-lg text-light-primary hover:underline">Demander un RDV</a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[24px]" aria-hidden="true">person</span>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dr. [Nom à confirmer 03]</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Pédiatrie</p>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Planning de consultation : à confirmer par la direction médicale.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sur demande de RDV</span>
+                <a href="../rendez-vous/PriseDeRendezVous.html" class="font-label text-label-lg text-light-primary hover:underline">Demander un RDV</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Emergency Contact Section (Strictly separated from routine appointments) -->
+      <section id="urgences" class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12">
+          <div class="bg-light-error-container border border-light-outline-variant rounded-lg p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 flex flex-col gap-2">
+              <div class="inline-flex items-center gap-2 text-light-on-error-container">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">emergency</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Urgences médicales — Service 24h/24 (selon annuaires publics)</span>
+              </div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-error-container">
+                En cas d&#39;urgence médicale, n&#39;utilisez pas le formulaire de rendez-vous en ligne.
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-error-container">
+                Contactez directement le standard d&#39;urgence par téléphone ou présentez-vous à l&#39;accueil : Cité des Frères Hadji, N°4, Bab Dzair, Blida.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+              <a href="tel:+21300000000" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-light-error text-light-on-error font-label text-label-lg hover:opacity-90">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                <span class="tabular-nums">+213 (0) 25 XX XX XX [Urgences]</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Center Information & Location -->
+      <section class="bg-light-surface">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnwwY9ynGH14Oc6LbpjvSnaVGVo52yd_BySKjePheMhZv3AnzDkVmGxD_xSB0zFJkAPxvRrb341_Am-NVLX5RWOW6xQe1KEhbU04IeVpSl5du4g2jE-_3ViFQTvOmPzHdfT4UZG8F7C9MLciDFzIjoqWrZgPZPFDlQXbekmaIZEq71WDcy-0Dx3CInI37E448onhGBOFV_9MwaZlGkYtrHoKf76b26NnFRwLO7MfWzdjByKnFC8-gEG78" alt="Façade de Clinica Santé Blida à Bab Dzair" class="w-full h-72 object-cover" data-stitch-original-src="d2ca6362d639ae83===../../images/center_exterior.jpg">
+            </div>
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Nous trouver à Blida
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Clinica Santé Blida est située au cœur de Bab Dzair. Les coordonnées téléphoniques exactes et les horaires détaillés par spécialité sont en cours de confirmation.
+            </p>
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-light-primary text-[20px] mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Adresse vérifiée</div>
+                  <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Cité des Frères Hadji, N°4, Bab Dzair, Blida, Algérie</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-light-primary text-[20px] mt-0.5" aria-hidden="true">call</span>
+                <div>
+                  <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Téléphone accueil (modifiable)</div>
+                  <div data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">+213 (0) 25 XX XX XX [Numéro à confirmer]</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <a href="../contact/Contact.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-surface border border-light-outline-variant text-light-primary font-label text-label-lg hover:bg-light-surface-container-low">
+                <span>Accès, carte et horaires</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVLL1H5-ytbqBpPjKHu_Pl4t4ZWddHLch_B3po6FkE9I1Ut86dzMQErrpApdGy15-cL7iI3uBa39y8_mI2h6gwN-fSn5P4fwpg0Xa7ELD-dDu8XXeaz1UYRplp2wycp4vxhS-kqBs6Bo7CEGzSrrsR-Irz8ENDYcckfL7hQFzKIRvI114mfuPCaXcGXuMLbmizXkwZgIM4oRhJOKRa_B9Evj_F6b3R04gLdtm0Bf5Q54dHsNCA5CU7522T" alt="Clinica Santé Blida" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="5af66c6eb357cd6e===../../uploads/download-1-797894.jpg">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">CLINICA SANTÉ BLIDA</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-prose">
+            Centre privé de diagnostic médical et de soins pluridisciplinaires. Cité des Frères Hadji, N°4, Bab Dzair, Blida, Algérie.
+          </p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Les numéros de téléphone, noms des praticiens et horaires détaillés sont affichés à titre de maquette en attente de confirmation par la clinique.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Navigation</h3>
+          <a href="Accueil.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Accueil</a>
+          <a href="../a-propos/APropos.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">À propos</a>
+          <a href="../specialites/SpecialitesMedicales.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Spécialités médicales</a>
+          <a href="../equipe-medicale/EquipeMedicale.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Équipe médicale</a>
+          <a href="../rendez-vous/PriseDeRendezVous.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Prendre rendez-vous</a>
+          <a href="../contact/Contact.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Contact &amp; accès</a>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Contact &amp; Administration</h3>
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">+213 (0) 25 XX XX XX [À confirmer]</span>
+          <a href="https://www.facebook.com/share/1EZFuVFSjp/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-primary hover:underline">
+            <span>Page Facebook officielle</span>
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">open_in_new</span>
+          </a>
+          <a href="../admin/TableauDeBordAdmin.html" class="mt-2 inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">admin_panel_settings</span>
+            <span>Concept Espace Administration</span>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant py-4 px-4 md:px-6 max-w-[1280px] mx-auto flex flex-wrap items-center justify-between gap-2 text-body-sm text-light-on-surface-variant">
+        <span>© Clinica Santé Blida — Prototype de conception</span>
+        <span>Français (défaut) / العربية (RTL)</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const i18n = {
+      fr: {
+        top_emergency: "Urgences médicales 24h/24 (selon annuaires publics) — Contact téléphonique direct uniquement :",
+        top_emergency_link: "Voir les accès & numéros",
+        brand_sub: "Centre de diagnostic médical",
+        nav_home: "Accueil",
+        nav_about: "À propos",
+        nav_specialties: "Spécialités",
+        nav_team: "Équipe médicale",
+        nav_contact: "Contact",
+        nav_cta: "Prendre rendez-vous",
+        hero_badge: "Bab Dzair, Blida — Algérie",
+        hero_title: "Votre santé mérite une prise en charge attentive.",
+        hero_subtitle: "Un centre de diagnostic et de soins pluridisciplinaires à Blida.",
+        hero_cta_primary: "Prendre rendez-vous",
+        hero_cta_secondary: "Découvrir nos spécialités",
+        hero_note: "Les demandes de rendez-vous en ligne sont soumises à la validation du secrétariat médical.",
+        spec_heading: "Accès rapide aux spécialités vérifiées",
+        spec_sub: "Consultations médicales, imagerie diagnostique et biologie médicale réunies au sein d'un même établissement.",
+        spec_all: "Voir toutes les fiches",
+        diag_heading: "Pôles diagnostiques principaux",
+        diag_sub: "Des examens réalisés sur orientation médicale. Les descriptions détaillées et modalités pratiques sont en cours de validation par la clinique.",
+        team_heading: "Équipe médicale pluridisciplinaire",
+        team_sub: "Le centre répertorie 10 membres dans son équipe médicale. Les noms et plannings ci-dessous sont des emplacements réservés en attente de validation."
+      },
+      ar: {
+        top_emergency: "الاستعجالات الطبية 24/24 (حسب الأدلة العمومية) — الاتصال الهاتفي المباشر فقط:",
+        top_emergency_link: "عرض العنوان والأرقام",
+        brand_sub: "مركز التشخيص الطبي والعلاج",
+        nav_home: "الرئيسية",
+        nav_about: "من نحن",
+        nav_specialties: "التخصصات",
+        nav_team: "الفريق الطبي",
+        nav_contact: "اتصل بنا",
+        nav_cta: "طلب موعد",
+        hero_badge: "باب الجزائر، البليدة — الجزائر",
+        hero_title: "صحتكم تستحق رعاية طبية دقيقة ومهتمة.",
+        hero_subtitle: "مركز متعدد التخصصات للتشخيص الطبي والعلاج في البليدة.",
+        hero_cta_primary: "طلب موعد",
+        hero_cta_secondary: "اكتشاف التخصصات",
+        hero_note: "طلبات المواعيد عبر الإنترنت تخضع لتأكيد الأمانة الطبية للمركز.",
+        spec_heading: "وصول سريع إلى التخصصات المعتمدة",
+        spec_sub: "فحوصات طبية، أشعة تشخيصية، وتحاليل طبية في مؤسسة واحدة.",
+        spec_all: "عرض جميع التخصصات",
+        diag_heading: "أقطاب التشخيص الرئيسية",
+        diag_sub: "فحوصات تُجرى بتوجيه طبي. الأوصاف التفصيلية قيد المراجعة من طرف إدارة المركز.",
+        team_heading: "الفريق الطبي متعدد التخصصات",
+        team_sub: "يضم المركز 10 أعضاء في فريقه الطبي. الأسماء والجداول الزمنية أدناه نماذج قابلة للتعديل في انتظار التأكيد."
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) el.textContent = i18n[lang][key];
+      });
+      const btnFr = document.getElementById('btn-lang-fr');
+      const btnAr = document.getElementById('btn-lang-ar');
+      if (lang === 'ar') {
+        btnAr.className = 'px-2.5 py-1 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        btnFr.className = 'px-2.5 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change';
+      } else {
+        btnFr.className = 'px-2.5 py-1 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        btnAr.className = 'px-2.5 py-1 rounded-sm font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change';
+      }
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+  </script>
+
+
+</body></html>

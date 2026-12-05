@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #166534;
+  --color-brand-emerald: #2E7D32;
+  --color-emergency-red: #BA1A1A;
+  --color-success: #1F6C3A;
+  --color-on-success: #FFFFFF;
+  --color-warning: #9A6700;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #004C22;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #166534;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #49654D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E4F0E5;
+  --color-light-on-secondary-container: #1B3621;
+  --color-light-tertiary: #722736;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFECED;
+  --color-light-on-tertiary-container: #5C1626;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #181D18;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E0E4DC;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F9F7;
+  --color-light-surface-container: #EEF2EE;
+  --color-light-surface-container-high: #E6E9E2;
+  --color-light-surface-container-highest: #DCE1DA;
+  --color-light-on-surface: #181D18;
+  --color-light-surface-variant: #E4ECE4;
+  --color-light-on-surface-variant: #404940;
+  --color-light-outline: #707A6F;
+  --color-light-outline-variant: #D4DDD5;
+  --color-light-inverse-surface: #2D322D;
+  --color-light-inverse-on-surface: #EEF2EB;
+  --color-light-inverse-primary: #8BD79B;
+
+  --font-display: "Yrsa", Georgia, serif;
+  --font-headline: "Yrsa", Georgia, serif;
+  --font-title: "Lato", sans-serif;
+  --font-body: "Lato", sans-serif;
+  --font-label: "Lato", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "Noto Sans Arabic", "Lato", sans-serif;
+  }
+
+  html[dir="rtl"] .font-headline,
+  html[dir="rtl"] .font-display,
+  html[dir="rtl"] .font-title,
+  html[dir="rtl"] .font-label,
+  html[dir="rtl"] .font-body {
+    font-family: "Noto Sans Arabic", "Lato", sans-serif;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #004C22;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
